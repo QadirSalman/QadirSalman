@@ -6,9 +6,9 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Senior Full-Stack Engineer with **6+ years of experience** owning production-grade systems end to end
+- 🚀 Senior Full-Stack Engineer with **7+ years of experience** owning production-grade systems end to end
 - 💼 Specialized in **SaaS, eCommerce, ERP, and multi-tenant platforms**
-- 💳 Built payment workflows using **Stripe, PayPal, Clover, Authorize.Net, and Square**
+- 💳 Built payment workflows across **7 gateways plus Apple Pay**: Stripe, PayPal, Clover, Authorize.Net, Square, QuickBooks Payments, and Paysley
 - 🤖 Build **AI-powered applications** using RAG, OpenAI, Gemini, embeddings, PostgreSQL, and pgvector
 - 🏗️ Strong focus on **backend architecture, API design, performance, and system scalability**
 - 🎯 Take **full technical ownership** from architecture and development through production deployment
@@ -20,7 +20,7 @@
 ✔ Architect and build **multi-tenant SaaS platforms** end to end  
 ✔ Develop **AI-powered applications** using RAG, LLM APIs, embeddings, and vector search  
 ✔ Design clean, secure, and scalable **REST APIs**  
-✔ Integrate complex **payment systems** using Stripe, PayPal, Clover, Authorize.Net, and Square  
+✔ Integrate complex **payment systems** using Stripe, PayPal, Clover, Authorize.Net, Square, QuickBooks Payments, Paysley, and Apple Pay  
 ✔ Optimize backend performance through **query tuning, caching, and background processing**  
 ✔ Build complete business systems, including **ERP solutions, admin panels, and workflow automation**  
 ✔ Develop full-stack applications using **Laravel, React, Next.js, Node.js, and TypeScript**
